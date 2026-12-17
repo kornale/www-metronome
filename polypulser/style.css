@@ -182,13 +182,10 @@ a:hover { text-decoration-thickness: 3px; }
 .site-footer nav { display: flex; gap: var(--space-16); }
 
 /* Buttons */
-.store {
-  display: inline-flex; align-items: center; gap: var(--space-10);
-  padding: var(--module-spacing) var(--space-20); border-radius: var(--radius-full);
-  background: var(--label); color: var(--background);
-  font-weight: 600; font-size: 17px; text-decoration: none;
-}
-.store .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--accent); flex: none; }
+/* The official store badges, shown at the same height side by side. */
+.stores { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-10); }
+.stores a { display: block; border-radius: 8px; }
+.stores img { display: block; height: 48px; width: auto; }
 
 /* ---------- Home ---------- */
 .hero { padding: 56px 0 32px; }
@@ -535,7 +532,8 @@ a:hover { text-decoration-thickness: 3px; }
 .cta { margin-top: 72px; text-align: center; }
 .cta h2 { font-size: clamp(28px, 4.5vw, 40px); margin: 0 0 var(--space-8); letter-spacing: -0.02em; }
 .cta p { margin: 0 0 var(--space-24); }
-.cta img { width: 96px; height: 96px; border-radius: 22px; margin: 0 auto var(--space-20); }
+.cta .stores { justify-content: center; }
+.cta > img { width: 96px; height: 96px; border-radius: 22px; margin: 0 auto var(--space-20); }
 
 /* ---------- Text pages (Support, Privacy) ---------- */
 .doc { max-width: var(--prose-width); margin: 0 auto; padding: 48px var(--gutter) 0; }
